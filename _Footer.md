@@ -1,1 +1,1 @@
-\>_ EzConsole by DAndrëwBox (2022 - 2024)
+[\>_] EzConsole by DAndrëwBox (2022 - 2024)
