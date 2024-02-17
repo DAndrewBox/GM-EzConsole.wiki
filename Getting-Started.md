@@ -4,11 +4,11 @@
 
 2. (A) Import the contents into your project just draggin the `GM-EzConsole-[version].yymps` file into it.
 
-3. (B) You can also import it into your project using the top toolbar on Tools > Import Local Package > Select the `GM-EzConsole-[version].yymps` file.
+2. (B) You can also import it into your project using the top toolbar on Tools > Import Local Package > Select the `GM-EzConsole-[version].yymps` file.
 
-4. A window should appear asking you to select the resources you want to import.
+3. A window should appear asking you to select the resources you want to import.
 
-5. Select the `GML-EzConsole` folder, press `Add All`, and then click `Import`.
+4. Select the `GML-EzConsole` folder, press `Add All`, and then click `Import`.
 
 <p style="text-align: center;">
   <img src="https://i.imgur.com/MvnB1mG.png" width="75%"/>
