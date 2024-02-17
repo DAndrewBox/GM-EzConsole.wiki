@@ -1,1 +1,1 @@
-`[>_]` EzConsole by DAndrëwBox (2022 - 2024)
+`[> EzConsole by DAndrëwBox (2022 - 2024)_ ]`
