@@ -1,6 +1,13 @@
 # GameMaker's EzConsole
 > A GameMaker 2.3+ extension that adds a customizable debug console to your game.
 
+## Table of Contents
+1. Getting Started
+2. Commands
+3. Customization
+
+***
+
 ## Versioning and Compatibility
 Any of the releases of this extension are compatible with GameMaker from versions from 2.3+. But the table below shows the compatibility of each release.
 
@@ -21,9 +28,3 @@ Any of the releases of this extension are compatible with GameMaker from version
 |  2023.1 - 2023.10 |        ⚠️         |        ✅         |       ✅\*        |        ⚠️         |
 |           2023.11+ |        ⚠️         |        ✅         |       ✅        |       ✅\*        |
 
-***
-
-## Table of Contents
-1. Getting Started
-2. Commands
-3. Customization
