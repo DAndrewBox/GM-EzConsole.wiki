@@ -4,15 +4,15 @@
 
 2. (A) Import the contents into your project just draggin the `GM-EzConsole-[version].yymps` file into it.
 
-2. (B) You can also import it into your project using the top toolbar on Tools > Import Local Package > Select the `GM-EzConsole-[version].yymps` file.
+3. (B) You can also import it into your project using the top toolbar on Tools > Import Local Package > Select the `GM-EzConsole-[version].yymps` file.
 
-3. A window should appear asking you to select the resources you want to import.
+4. A window should appear asking you to select the resources you want to import.
 
-4. Select the `GML-EzConsole` folder, press `Add All`, and then click `Import`.
+5. Select the `GML-EzConsole` folder, press `Add All`, and then click `Import`.
 
 <p style="text-align: center;">
   <img src="https://i.imgur.com/MvnB1mG.png" width="75%"/>
-<p>
+</p>
 
 6. You can now use the extension in your project!
 
@@ -28,8 +28,7 @@ Just import the extension and you should be good to go. :)
 
 ## Setting up on an existing project
 
-**IMPORTANT NOTE:** If you already installed this extension before and have custom commands callbacks or functions on the `ezConsole_custom_commands` script,
-**you should not import the `ezConsole_custom_commands` on step 1**.
+> **IMPORTANT NOTE:** If you already installed this extension before and have custom commands callbacks or functions on the `ezConsole_custom_commands` script, **you should not import the `ezConsole_custom_commands` on step 1**.
 
 If you want to set up the extension on an existing project, you can do so by following these steps:
 
@@ -38,6 +37,38 @@ If you want to set up the extension on an existing project, you can do so by fol
 3. Make sure you have the `__EzConsole__` object in your `EzConsole\Objects` folder.
 4. Make sure you have the `GM-EzConsole` folder, and the following files: `default_commands.json`, `default-dark.skin` and `default-light.skin` files
    in your `Included Files` folder (or try to find it on your `datafiles` project folder).
-5. Place the `__EzConsole__` object in the first room of your project (or create it from code after the `Room Start` event).
-6. Run your project and press `F1` to open the console.
+5. If you have the `ezConsole_autocreate` flag deactivated (see [Features customization](#features-customization)), then place the `__EzConsole__` object in the first room of your project.
+6. Run your project and press `F1` _(by default)_ to open the console.
 7. If you can see the console window, you're good to go.
+
+---
+
+## Features customization
+
+You can customize some of the features of the console on the `ezConsole_configurations` script.
+
+The following table shows the available configurations and their default values:
+
+| Configuration                         | Description                                                                                 | Default value               |
+| :------------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------- |
+| `ezConsole_files`                     | An array with the filenames of the files with custom commands to import.                    | `["default_commands.json"]` |
+| `ezConsole_skin_selected`             | The skin to use for the console.                                                            | `"default-dark.skin"`       |
+| `ezConsole_debug_only`                | If `true`, the console will only be available on debug mode.                                | `false`                     |
+| `ezConsole_callback_onOpen`           | The function to call when the console is opened.                                            | -1                          |
+| `ezConsole_callback_onClose`          | The function to call when the console is closed.                                            | -1                          |
+| `ezConsole_callback_onLog`            | The function to call when a log is added to the console.                                    | -1                          |
+| `ezConsole_callback_onDestroy`        | The function to call when the console is destroyed.                                         | -1                          |
+| `ezConsole_callback_onGameEnd`        | The function to call when the game ends.                                                    | `console_save_log_to_file`  |
+| `ezConsole_enable_blur`               | If `true`, the game will be blurred behind the console when is opened. (Might use more GPU) | `true`                      |
+| `ezConsole_enable_suggestions`        | If `true`, the console will show suggestions in the console bar for the commands.           | `true`                      |
+| `ezConsole_enable_typeahead`          | If `true`, the console will show type-ahead suggestions for the commands.                   | `true`                      |
+| `ezConsole_enable_screenfill`         | If `true`, the console will fill the entire screen with a color when the console is opened. | `true`                      |
+| `ezConsole_enable_typeahead_icons`    | If `true`, the console will show icons for the type-ahead suggestions.                      | `true`                      |
+| `ezConsole_enable_typeahead_inst_ref` | If `true`, the console will show instance reference index for the type-ahead suggestions.   | `true`                      |
+| `ezConsole_prop_depth`                | The depth of the console.                                                                   | `-10000`                    |
+| `ezConsole_prop_start_open`           | If `true`, the console will start opened.                                                   | `true`                      |
+| `ezConsole_prop_typeahead_elements`   | The max number of elements to show on the type-ahead suggestions.                           | `20`                        |
+| `ezConsole_autocreate`                | If `true`, the console will be created automatically when the game starts.                  | `true`                      |
+| `ezConsole_key_toggle`                | The key to toggle the console.                                                              | `vk_f1`                     |
+
+---
