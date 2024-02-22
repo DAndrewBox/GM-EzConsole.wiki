@@ -59,7 +59,7 @@ The following table shows the available configurations and their default values:
 | `ezConsole_callback_onLog`            | The function to call when a log is added to the console.                                    | -1                          |
 | `ezConsole_callback_onDestroy`        | The function to call when the console is destroyed.                                         | -1                          |
 | `ezConsole_callback_onGameEnd`        | The function to call when the game ends.                                                    | `console_save_log_to_file`  |
-| `ezConsole_enable_blur`               | If `true`, the game will be blurred behind the console when is opened. (Might use more GPU) | `true`                      |
+| `ezConsole_enable_blur`               | If `true`, the game will be blurred behind the console when is opened. (Will use more GPU) | `true`                      |
 | `ezConsole_enable_suggestions`        | If `true`, the console will show suggestions in the console bar for the commands.           | `true`                      |
 | `ezConsole_enable_typeahead`          | If `true`, the console will show type-ahead suggestions for the commands.                   | `true`                      |
 | `ezConsole_enable_screenfill`         | If `true`, the console will fill the entire screen with a color when the console is opened. | `true`                      |
