@@ -48,6 +48,8 @@ The theme format is very simple, it is just a JSON file with the following struc
   "blur_amount": 0,
   "screenfill_color": "",
   "screenfill_alpha": 0,
+  "typeahead_text_color": "",
+  "typeahead_text_color_highlight": "",
 }
 ```
 
