@@ -1,5 +1,6 @@
 ## Using a theme
 
+> [!NOTE]
 > Since version v1.2.0, the console supports themes. You can use a theme by changing the value of the `ezConsole_skin_selected` variable in the `ezConsole_configurations` script for the name of the theme you want to use (see [Features customization](./Getting-Started#features-customization)).
 
 The themes files should be located in the `GM-EzConsole` folder on your `Included Files`.
@@ -12,9 +13,10 @@ The following themes are available by default:
 ---
 
 ## Create your own theme (using .skin files)
-
+> [!NOTE]
 > Since version 1.2.0, you can create your own theme using a `JSON` struct. To do so, you can create a new file in the `GM-EzConsole` folder with the `.skin` extension.
 
+> [!IMPORTANT]
 > Since version 1.3.0, some fields were removed since they are not used anymore. This could cause problems if you are using a theme created for version 1.3+ on version 1.2.0. Please be sure your theme is compatible with the version you are using.
 
 The theme format is very simple, it is just a JSON file with the following structure:
@@ -86,6 +88,12 @@ The following table describes the meaning of each field:
 | screenfill_alpha               | number | The alpha of the screenfill.                                                                                                 |
 | typeahead_text_color           | string | The hexadecimal color of the text in the typeahead suggestions. (ex: "#FFFFFF")                                              |
 | typeahead_text_color_highlight | string | The hexadecimal color of the text in the typeahead suggestions when highlighted. (ex: "#FFFFFF")                             |
+
+---
+
+## Create your own theme (via code)
+
+
 
 ---
 
