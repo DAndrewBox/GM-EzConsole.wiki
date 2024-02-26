@@ -13,6 +13,7 @@ The following themes are available by default:
 ---
 
 ## Create your own theme (using .skin files)
+
 > [!NOTE]
 > Since version 1.2.0, you can create your own theme using a `JSON` struct. To do so, you can create a new file in the `GM-EzConsole` folder with the `.skin` extension.
 
@@ -51,7 +52,7 @@ The theme format is very simple, it is just a JSON file with the following struc
   "screenfill_color": "",
   "screenfill_alpha": 0,
   "typeahead_text_color": "",
-  "typeahead_text_color_highlight": "",
+  "typeahead_text_color_highlight": ""
 }
 ```
 
@@ -93,11 +94,42 @@ The following table describes the meaning of each field:
 
 ## Create your own theme (via code)
 
+> [!IMPORTANT]
+> You must create the theme inside the `ezConsole_custom_themes` script.
 
+
+You can also create your own theme using code. To do so, you can use just a few lines of code. The following code is an example on how to recreate the `default-dark.skin` theme using code:
+
+```js
+new EzConsoleSkin(
+		new EzConsoleSkinOwnership("default-dark-example", "DAndrëwBox", "1.3"),
+		new EzConsoleSkinSize(1, .33, 0),
+		new EzConsoleSkinBackground(#07071e, .66),
+		new EzConsoleSkinText(fnt_ezConsole_Smooth, 0, 0, #eeeeee, #ff004d, #ffec27, #8396bc, 1.),
+		new EzConsoleSkinBar(16, #0f0f3c, #ffa040, 4, 4),
+		new EzConsoleSkinMisc("_", 1, ">", #07071e, .33, #eeeeee, #0f0f3c),
+	);
+```
+
+The `EzConsoleSkin` object is a helper object that will create a theme for you. It receives the following parameters:
+
+| Parameter  | Type                      | Description                                                                                                                                                                                   |
+| :--------- | :------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ownership  | `EzConsoleSkinOwnership`  | The ownership of the theme. It receives the name, author, and version of the theme.                                                                                                           |
+| size       | `EzConsoleSkinSize`       | The size of the console. It receives the width, height, and anchor of the console.                                                                                                            |
+| background | `EzConsoleSkinBackground` | The background of the console. It receives the color and alpha of the background.                                                                                                             |
+| text       | `EzConsoleSkinText`       | The text of the console. It receives the font, x offset, y offset, common color, error color, warning color, info color, and alpha of the text.                                               |
+| bar        | `EzConsoleSkinBar`        | The bar of the console. It receives the height, color, highlight color, x padding, and y padding of the bar.                                                                                  |
+| misc       | `EzConsoleSkinMisc`       | The miscellaneous of the console. It receives the blink character, blink rate, start character, screenfill color, screenfill alpha, typeahead text color, and typeahead text color highlight. |
+
+The `EzConsoleSkinOwnership`, `EzConsoleSkinSize`, `EzConsoleSkinBackground`, `EzConsoleSkinText`, `EzConsoleSkinBar`, and `EzConsoleSkinMisc` objects are helper objects that will create the theme for you. These constructors are explained in the [Constructors](../Constructor) reference section.
 
 ---
 
 ## Change console styles (Not Recommended but possible)
+
+> [!CAUTION]
+> Changing the console styles directly is not recommended because it could break the console. If you want to change the console styles, I recommend creating a new theme using the `.skin` file or using the `EzConsoleSkin` object.
 
 The console is very customizable using themes, but if you want to change some properties that are not available in the theme file, you can do so by changing the values of the variables in the `__EzConsole__` object create event.
 
