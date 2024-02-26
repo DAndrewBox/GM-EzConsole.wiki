@@ -122,7 +122,7 @@ The `EzConsoleSkin` object is a helper object that will create a theme for you. 
 | bar        | `EzConsoleSkinBar`        | The bar of the console. It receives the height, color, highlight color, x padding, and y padding of the bar.                                                                                  |
 | misc       | `EzConsoleSkinMisc`       | The miscellaneous of the console. It receives the blink character, blink rate, start character, screenfill color, screenfill alpha, typeahead text color, and typeahead text color highlight. |
 
-The `EzConsoleSkinOwnership`, `EzConsoleSkinSize`, `EzConsoleSkinBackground`, `EzConsoleSkinText`, `EzConsoleSkinBar`, and `EzConsoleSkinMisc` objects are helper objects that will create the theme for you. These constructors are explained in the [Constructors](../Constructor) reference section.
+The `EzConsoleSkinOwnership`, `EzConsoleSkinSize`, `EzConsoleSkinBackground`, `EzConsoleSkinText`, `EzConsoleSkinBar`, and `EzConsoleSkinMisc` objects are helper objects that will create the theme for you. These constructors are explained in the [Constructors](./Constructors) reference section.
 
 ---
 
