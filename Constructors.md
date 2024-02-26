@@ -1,6 +1,6 @@
 ## `EzConsoleCommand`
-> Creates a new command for the console.
 
+> Creates a new command for the console.
 
 | Parameter | Description                                                                       | Required | Default value  |
 | --------- | --------------------------------------------------------------------------------- | -------- | -------------- |
@@ -13,6 +13,7 @@
 ---
 
 ## `EzConsoleCommandArgument`
+
 > Used to define an argument for a command. Arguments are used to pass data to the command callback.
 
 | Parameter | Description                                            | Required | Default value  |
@@ -25,6 +26,7 @@
 ---
 
 ## `EzConsoleCommandArgumentWithOptions`
+
 > Used to define an argument for a command with pre-defined options to choose. Arguments are used to pass data to the command callback.
 
 | Parameter | Description                                                       | Required | Default value  |
@@ -37,6 +39,7 @@
 ---
 
 ## Asset types for arguments
+
 > The asset types are used to define the type of the argument for type-ahead suggestions. The following table shows the ezConsole types supported and their respective values.
 
 | Type on code              | Type on json        |
@@ -49,3 +52,98 @@
 | `ezConsole_type_script`   | "script"            |
 | `ezConsole_type_room`     | "room"              |
 | `ezConsole_type_instance` | "instance"          |
+
+---
+
+> [!INFO]
+> The next constructors were added on version 1.3.0 of the extension. If you are using a previous version, please update to the latest version to use these constructors.
+
+## `EzConsoleSkin`
+
+> Creates a new skin for the console.
+
+| Parameter | Description | Required | Default value |
+| --------- | ----------- | -------- | ------------- |
+
+---
+
+## `EzConsoleSkinOwnership`
+
+> Creates a new ownership reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter | Description              | Required | Default value         |
+| --------- | ------------------------ | -------- | --------------------- |
+| name      | The name of the skin.    | Yes      |                       |
+| author    | The author of the skin.  | Yes      | "unknown"             |
+| version   | The version of the skin. | Yes      | `<ezConsole_version>` |
+
+---
+
+## `EzConsoleSkinSize`
+
+> Creates a new size reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter | Description             | Required | Default value |
+| --------- | ----------------------- | -------- | ------------- |
+| width     | The width of the skin.  | Yes      |               |
+| height    | The height of the skin. | Yes      |               |
+| anchor    | The anchor of the skin. | No       | `0`           |
+
+---
+
+## `EzConsoleSkinBackground`
+
+> Creates a new background reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter   | Description                     | Required | Default value |
+| ----------- | ------------------------------- | -------- | ------------- |
+| bg_color    | The color of the skin.          | Yes      |               |
+| bg_alpha    | The alpha of the skin.          | No       | `1`           |
+| blur_amount | The amount of blur of the skin. | No       | `0.20`        |
+
+---
+
+## `EzConsoleSkinText`
+
+> Creates a new reference for text properties for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter         | Description                   | Required | Default value |
+| ----------------- | ----------------------------- | -------- | ------------- |
+| text_font         | The font of the skin.         | Yes      |               |
+| text_font_xoff    | The x offset of the font.     | Yes      |               |
+| text_font_yoff    | The y offset of the font.     | Yes      |               |
+| text_color_common | The common color of the font. | Yes      |               |
+| text_color_error  | The error color of the font.  | Yes      |               |
+| text_color_warn   | The warn color of the font.   | Yes      |               |
+| text_color_info   | The info color of the font.   | Yes      |               |
+| text_alpha        | The alpha of the font.        | Yes      |               |
+
+---
+
+## `EzConsoleSkinBar`
+
+> Creates a new reference for the text bar properties for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter           | Description                                                     | Required | Default value |
+| ------------------- | --------------------------------------------------------------- | -------- | ------------- |
+| bar_height          | The height of the bar.                                          | Yes      |               |
+| bar_color           | The color of the bar.                                           | Yes      |               |
+| bar_color_highlight | The highlight color of the bar. (Used during type-ahead events) | Yes      |               |
+| bar_xpad            | The x padding of the bar.                                       | Yes      |               |
+| bar_ypad            | The y padding of the bar.                                       | Yes      |               |
+
+---
+
+## `EzConsoleSkinMisc`
+
+> Creates a new reference for the miscellaneous properties for the console skin. Must be as a parameter of `EzConsoleSkin`.
+
+| Parameter                      | Description                                         | Required | Default value |
+| ------------------------------ | --------------------------------------------------- | -------- | ------------- |
+| text_blink_char                | The character to use for the blinking cursor.       | Yes      | "\_"          |
+| text_blink_rate                | The speed of the blinking cursor.                   | Yes      | `1`           |
+| text_start_char                | The character to use for the start of the text.     | Yes      | ">"           |
+| screenfill_color               | The color to use for the screen fill.               | Yes      | `#eeeeee`     |
+| screenfill_alpha               | The alpha to use for the screen fill.               | Yes      | `0.33`        |
+| typeahead_text_color           | The color to use for the type-ahead text.           | Yes      | `#eeeeee`     |
+| typeahead_text_color_highlight | The highlight color to use for the type-ahead text. | Yes      | `#0f0f3c`     |
