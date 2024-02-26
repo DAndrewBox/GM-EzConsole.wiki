@@ -2,9 +2,11 @@
 > A GameMaker 2.3+ extension that adds a customizable debug console to your game.
 
 ## Table of Contents
-1. Getting Started
-2. Commands
-3. Customization
+1. [Getting Started](./Getting-Started)
+2. [Command's Basics](./Commands-Basics)
+3. [Command's Basics](./Commands-Advanced) (@TO-DO)
+4. [Themes and Customization](./Themes-&-Customization)
+5. [Constructors](./Constructors)
 
 ***
 
