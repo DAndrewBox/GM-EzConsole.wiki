@@ -20,9 +20,6 @@ function console_command_alert(_args) {
 
 4. Now you should create a new console command using the constructor `EzConsoleCommand`. To add you arguments to the command, you should use the constructor `EzConsoleArgument` or `EzConsoleArgumentWithOptions`. You can see the meaning of each parameter on the [constructors page](./Constructors).
 
-````js
-
-
 This command constructor has the following format:
 
 ```js
@@ -46,7 +43,7 @@ You can also skip the step 4 by adding the commands via file. You can see how to
 By default, the extension comes with a set of base commands that you can use to test the extension.
 The commands are imported automatically when the extension is imported into your project and are saved in the `default_commands.json` file.
 
-> **Sidenote:** If you want to disable the import of the base commands, you can do so by removing `"default_commands.json"` from the `ezConsole_files` array on the `ezConsole_configuration` script and deleting the `default_commands.json` file.
+> **Sidenote:** If you want to disable the import of the base commands, you can do so by removing `"default_commands.json"` from the `ezConsole_files` array on the `ezConsole_configurations` script and deleting the `default_commands.json` file.
 
 The following table shows the list of base commands included on the `default_commands.json` file:
 
@@ -54,7 +51,7 @@ The following table shows the list of base commands included on the `default_com
 | ---------- | -------------------------------------------------- | ----------------------------------- | --------------------------- |
 | help       | Show the list of commands.                         | [command]                           | [false]                     |
 | message    | Shows a message on screen and pauses the game.     | [message]                           | [true]                      |
-| fullscreen | Toggles fullscreen mode.                           | [0/1]                               | [true]                      |
+| fullscreen | Toggles fullscreen mode.                           | [false/true]                        | [true]                      |
 | game       | Choose to end or restart the game.                 | [end/reset]                         | [true]                      |
 | create     | Create an object.                                  | [object_name, x, y, depth]          | [true, false, false, false] |
 | instances  | Show the list of active instances.                 | [object_name]                       | [true]                      |
@@ -62,8 +59,8 @@ The following table shows the list of base commands included on the `default_com
 | set        | Set a variable on an instance.                     | [instance_id, variable_name, value] | [true, true]                |
 | get        | Gets a variable or all variables from an instance. | [instance_id, variable_name]        | [false]                     |
 | delete     | Delete an instance.                                | [instance_id]                       | [true]                      |
-| fps        | Shows or toggles the current FPS.                  | [0/1]                               | [false]                     |
-| overlay    | Shows or hides the debug overlay.                  | [0/1]                               | [false]                     |
+| fps        | Shows or toggles the current FPS.                  | [false/true]                        | [false]                     |
+| overlay    | Shows or hides the debug overlay.                  | [false/true]                        | [false]                     |
 
 ---
 
@@ -93,7 +90,8 @@ Remember that the commands should have this format:
       "name": "argument_name",
       "desc": "Short description of the argument",
       "required": "true or false",
-      "type": "asset type of the argument by following the table on the previous section"
+      "type": "asset type of the argument by following the table on the previous section",
+      "options": ["array", "with", "options"]
     }
   ],
   "callback": "Function to call when the command is executed"
@@ -102,17 +100,18 @@ Remember that the commands should have this format:
 
 You can see some examples of a command on the `default_commands.json` file. The following table shows the meaning of each field:
 
-| Field         | Description                                        | Required               |
-| ------------- | -------------------------------------------------- | ---------------------- |
-| name          | The name of the command.                           | Yes                    |
-| short         | The short name of the command.                     | No (use "" to disable) |
-| desc          | The description of the command.                    | No                     |
-| args          | An array of arguments of the command.              | No                     |
-| args.name     | The name of the argument.                          | Yes                    |
-| args.desc     | The description of the argument.                   | No                     |
-| args.required | True if the argument is required, false otherwise. | No                     |
-| args.type     | The asset type of the argument.                    | No                     |
-| callback      | The function to call when the command is executed. | Yes                    |
+| Field         | Description                                                         | Required               |
+| ------------- | ------------------------------------------------------------------- | ---------------------- |
+| name          | The name of the command.                                            | Yes                    |
+| short         | The short name of the command.                                      | No (use "" to disable) |
+| desc          | The description of the command.                                     | No                     |
+| args          | An array of arguments of the command.                               | No                     |
+| args.name     | The name of the argument.                                           | Yes                    |
+| args.desc     | The description of the argument.                                    | No                     |
+| args.required | True if the argument is required, false otherwise.                  | No                     |
+| args.type     | The asset type of the argument.                                     | No                     |
+| args.options  | An array with the options available. Only valid if type is `option` | No                     |
+| callback      | The function to call when the command is executed.                  | Yes                    |
 
 ---
 
