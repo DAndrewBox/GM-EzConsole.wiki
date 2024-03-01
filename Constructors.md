@@ -40,7 +40,7 @@
 
 ## Asset types for arguments
 
-> [!INFO]
+> [!NOTE]
 > The `ezConsole_type_option` is used to define the type of the argument for type-ahead suggestions when the argument has pre-defined options to choose. Cannot be set via code, only on the json file. If you want an argument to have pre-defined options, you should use the `EzConsoleCommandArgumentWithOptions` constructor instead of `EzConsoleCommandArgument`.
 
 > The asset types are used to define the type of the argument for type-ahead suggestions. The following table shows the ezConsole types supported and their respective values.
@@ -59,7 +59,7 @@
 
 ---
 
-> [!INFO]
+> [!NOTE]
 > The next constructors were added on version 1.3.0 of the extension. If you are using a previous version, please update to the latest version to use these constructors.
 
 ## `EzConsoleSkin`
