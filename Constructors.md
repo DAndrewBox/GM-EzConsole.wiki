@@ -84,8 +84,8 @@
 | Parameter | Description              | Required | Default value         |
 | --------- | ------------------------ | -------- | --------------------- |
 | name      | The name of the skin.    | Yes      |                       |
-| author    | The author of the skin.  | Yes      | "unknown"             |
-| version   | The version of the skin. | Yes      | `<ezConsole_version>` |
+| author    | The author of the skin.  | No       | "unknown"             |
+| version   | The version of the skin. | No       | `<ezConsole_version>` |
 
 ---
 
@@ -150,10 +150,10 @@
 
 | Parameter                      | Description                                         | Required | Default value |
 | ------------------------------ | --------------------------------------------------- | -------- | ------------- |
-| text_blink_char                | The character to use for the blinking cursor.       | Yes      | "\_"          |
-| text_blink_rate                | The speed of the blinking cursor.                   | Yes      | `1`           |
-| text_start_char                | The character to use for the start of the text.     | Yes      | ">"           |
-| screenfill_color               | The color to use for the screen fill.               | Yes      | `#eeeeee`     |
-| screenfill_alpha               | The alpha to use for the screen fill.               | Yes      | `0.33`        |
-| typeahead_text_color           | The color to use for the type-ahead text.           | Yes      | `#eeeeee`     |
-| typeahead_text_color_highlight | The highlight color to use for the type-ahead text. | Yes      | `#0f0f3c`     |
+| text_blink_char                | The character to use for the blinking cursor.       | No       | "\_"          |
+| text_blink_rate                | The speed of the blinking cursor.                   | No       | `1`           |
+| text_start_char                | The character to use for the start of the text.     | No       | ">"           |
+| screenfill_color               | The color to use for the screen fill.               | No       | `#eeeeee`     |
+| screenfill_alpha               | The alpha to use for the screen fill.               | No       | `0.33`        |
+| typeahead_text_color           | The color to use for the type-ahead text.           | No       | `#eeeeee`     |
+| typeahead_text_color_highlight | The highlight color to use for the type-ahead text. | No       | `#0f0f3c`     |
