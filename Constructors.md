@@ -40,6 +40,9 @@
 
 ## Asset types for arguments
 
+> [!INFO]
+> The `ezConsole_type_option` is used to define the type of the argument for type-ahead suggestions when the argument has pre-defined options to choose. Cannot be set via code, only on the json file. If you want an argument to have pre-defined options, you should use the `EzConsoleCommandArgumentWithOptions` constructor instead of `EzConsoleCommandArgument`.
+
 > The asset types are used to define the type of the argument for type-ahead suggestions. The following table shows the ezConsole types supported and their respective values.
 
 | Type on code              | Type on json        |
@@ -52,6 +55,7 @@
 | `ezConsole_type_script`   | "script"            |
 | `ezConsole_type_room`     | "room"              |
 | `ezConsole_type_instance` | "instance"          |
+| `ezConsole_type_option`   | "option"            |
 
 ---
 
@@ -62,8 +66,14 @@
 
 > Creates a new skin for the console.
 
-| Parameter | Description | Required | Default value |
-| --------- | ----------- | -------- | ------------- |
+| Parameter                 | Description                               | Required | Default value |
+| ------------------------- | ----------------------------------------- | -------- | ------------- |
+| `EzConsoleSkinOwnership`  | The ownership of the skin.                | Yes      | -             |
+| `EzConsoleSkinSize`       | The size of the skin.                     | Yes      | -             |
+| `EzConsoleSkinBackground` | The background of the skin.               | Yes      | -             |
+| `EzConsoleSkinText`       | The text properties of the skin.          | Yes      | -             |
+| `EzConsoleSkinBar`        | The bar properties of the skin.           | Yes      | -             |
+| `EzConsoleSkinMisc`       | The miscellaneous properties of the skin. | Yes      | -             |
 
 ---
 
