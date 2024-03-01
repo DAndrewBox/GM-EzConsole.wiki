@@ -69,7 +69,6 @@ The following table shows the available configurations and their default values:
 | `ezConsole_prop_start_open`           | If `true`, the console will start opened.                                                   | `true`                      |
 | `ezConsole_prop_typeahead_elements`   | The max number of elements to show on the type-ahead suggestions.                           | `20`                        |
 | `ezConsole_prop_nav_scroll_speed`     | The speed of the scroll when navigating through the console.                                | `1`                         |
+| `ezConsole_prop_blur_quality`         | The quality of the blur effect. (1: Worse quality less GPU, 4: Best quality more GPU)       | `3`                         |
 | `ezConsole_autocreate`                | If `true`, the console will be created automatically when the game starts.                  | `true`                      |
 | `ezConsole_key_toggle`                | The key to toggle the console.                                                              | `vk_f1`                     |
-
----
