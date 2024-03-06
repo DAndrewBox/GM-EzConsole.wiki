@@ -9,6 +9,7 @@ The following themes are available by default:
 
 - `default-dark.skin`
 - `default-light.skin`
+- `default-ImGui.skin`
 
 ---
 
