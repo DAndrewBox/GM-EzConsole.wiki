@@ -9,7 +9,6 @@ The following themes are available by default:
 
 - `default-dark.skin`
 - `default-light.skin`
-- `default-ImGui.skin`
 
 ---
 
@@ -105,7 +104,7 @@ You can also create your own theme using code. To do so, you can use just a few 
 new EzConsoleSkin(
 		new EzConsoleSkinOwnership("default-dark-example", "DAndrëwBox", "1.3"),
 		new EzConsoleSkinSize(1, .33, 0),
-		new EzConsoleSkinBackground(#07071e, .66),
+		new EzConsoleSkinBackground(#07071e, #000000, .66, .0),
 		new EzConsoleSkinText(fnt_ezConsole_Smooth, 0, 0, #eeeeee, #ff004d, #ffec27, #8396bc, 1.),
 		new EzConsoleSkinBar(16, #0f0f3c, #ffa040, 4, 4),
 		new EzConsoleSkinMisc("_", 1, ">", #07071e, .33, #eeeeee, #0f0f3c),
