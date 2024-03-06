@@ -93,11 +93,11 @@
 
 > Creates a new size reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
 
-| Parameter | Description                                                    | Required | Default value |
-| --------- | -------------------------------------------------------------- | -------- | ------------- |
-| width     | The width of the skin.                                         | Yes      |               |
-| height    | The height of the skin.                                        | Yes      |               |
-| anchor    | The anchor of the skin. (Check `EZCONSOLE_ANCHOR` constructor) | No       | `0`           |
+| Parameter | Description                                             | Required | Default value |
+| --------- | ------------------------------------------------------- | -------- | ------------- |
+| width     | The width of the skin.                                  | Yes      |               |
+| height    | The height of the skin.                                 | Yes      |               |
+| anchor    | The anchor of the skin. (Check [`EZCONSOLE_ANCHOR`](./Enumerators) enum) | No       | `0`           |
 
 ---
 
