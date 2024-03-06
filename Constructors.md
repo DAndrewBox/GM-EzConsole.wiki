@@ -93,11 +93,11 @@
 
 > Creates a new size reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
 
-| Parameter | Description             | Required | Default value |
-| --------- | ----------------------- | -------- | ------------- |
-| width     | The width of the skin.  | Yes      |               |
-| height    | The height of the skin. | Yes      |               |
-| anchor    | The anchor of the skin. | No       | `0`           |
+| Parameter | Description                                                    | Required | Default value |
+| --------- | -------------------------------------------------------------- | -------- | ------------- |
+| width     | The width of the skin.                                         | Yes      |               |
+| height    | The height of the skin.                                        | Yes      |               |
+| anchor    | The anchor of the skin. (Check `EZCONSOLE_ANCHOR` constructor) | No       | `0`           |
 
 ---
 
@@ -105,11 +105,13 @@
 
 > Creates a new background reference for the console skin. Must be as a parameter of `EzConsoleSkin`.
 
-| Parameter   | Description                     | Required | Default value |
-| ----------- | ------------------------------- | -------- | ------------- |
-| bg_color    | The color of the skin.          | Yes      |               |
-| bg_alpha    | The alpha of the skin.          | No       | `1`           |
-| blur_amount | The amount of blur of the skin. | No       | `0.20`        |
+| Parameter    | Description                          | Required | Default value |
+| ------------ | ------------------------------------ | -------- | ------------- |
+| bg_color     | The color of the skin.               | Yes      |               |
+| border_color | The color of the border of the skin. | No       | `#000000`     |
+| bg_alpha     | The alpha of the skin.               | No       | `1`           |
+| border_alpha | The alpha of the border of the skin. | No       | `0`           |
+| blur_amount  | The amount of blur of the skin.      | No       | `0.20`        |
 
 ---
 
