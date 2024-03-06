@@ -97,7 +97,7 @@
 | --------- | ------------------------------------------------------- | -------- | ------------- |
 | width     | The width of the skin.                                  | Yes      |               |
 | height    | The height of the skin.                                 | Yes      |               |
-| anchor    | The anchor of the skin. (Check [`EZCONSOLE_ANCHOR`](./Enumerators) enum) | No       | `0`           |
+| anchor    | The anchor of the skin. (Check [`EZ_CONSOLE_ANCHOR`](./Enumerators) enum) | No       | `0`           |
 
 ---
 
