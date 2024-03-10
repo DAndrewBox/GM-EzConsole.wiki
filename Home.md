@@ -4,9 +4,10 @@
 ## Table of Contents
 1. [Getting Started](./Getting-Started)
 2. [Commands Basics](./Commands-Basics)
-3. [Commands Advanced](./Commands-Advanced) (@TO-DO)
+3. [Commands Advanced](./Commands-Advanced)
 4. [Themes and Customization](./Themes-&-Customization)
 5. [Constructors](./Constructors)
+6. [Enumerators](./Enumerators)
 
 ***
 
