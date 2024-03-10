@@ -8,6 +8,7 @@
 4. [Themes and Customization](./Themes-&-Customization)
 5. [Constructors](./Constructors)
 6. [Enumerators](./Enumerators)
+7. [Functions For You To Use](./User-Functions)
 
 ***
 
