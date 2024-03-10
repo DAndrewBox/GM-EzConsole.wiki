@@ -119,16 +119,16 @@
 
 > Creates a new reference for text properties for the console skin. Must be as a parameter of `EzConsoleSkin`.
 
-| Parameter         | Description                   | Required | Default value |
-| ----------------- | ----------------------------- | -------- | ------------- |
-| text_font         | The font of the skin.         | Yes      |               |
-| text_font_xoff    | The x offset of the font.     | Yes      |               |
-| text_font_yoff    | The y offset of the font.     | Yes      |               |
-| text_color_common | The common color of the font. | Yes      |               |
-| text_color_error  | The error color of the font.  | Yes      |               |
-| text_color_warn   | The warn color of the font.   | Yes      |               |
-| text_color_info   | The info color of the font.   | Yes      |               |
-| text_alpha        | The alpha of the font.        | Yes      |               |
+| Parameter         | Description                   | Required |
+| ----------------- | ----------------------------- | -------- |
+| text_font         | The font of the skin.         | Yes      |
+| text_font_xoff    | The x offset of the font.     | Yes      |
+| text_font_yoff    | The y offset of the font.     | Yes      |
+| text_color_common | The common color of the font. | Yes      |
+| text_color_error  | The error color of the font.  | Yes      |
+| text_color_warn   | The warn color of the font.   | Yes      |
+| text_color_info   | The info color of the font.   | Yes      |
+| text_alpha        | The alpha of the font.        | Yes      |
 
 ---
 
@@ -136,13 +136,14 @@
 
 > Creates a new reference for the text bar properties for the console skin. Must be as a parameter of `EzConsoleSkin`.
 
-| Parameter           | Description                                                     | Required | Default value |
-| ------------------- | --------------------------------------------------------------- | -------- | ------------- |
-| bar_height          | The height of the bar.                                          | Yes      |               |
-| bar_color           | The color of the bar.                                           | Yes      |               |
-| bar_color_highlight | The highlight color of the bar. (Used during type-ahead events) | Yes      |               |
-| bar_xpad            | The x padding of the bar.                                       | Yes      |               |
-| bar_ypad            | The y padding of the bar.                                       | Yes      |               |
+| Parameter           | Description                                                     | Required |
+| ------------------- | --------------------------------------------------------------- | -------- |
+| bar_height          | The height of the bar.                                          | Yes      |
+| bar_color           | The color of the bar.                                           | Yes      |
+| bar_color_highlight | The highlight color of the bar. (Used during type-ahead events) | Yes      |
+| bar_xpad            | The x padding of the bar.                                       | Yes      |
+| bar_ypad            | The y padding of the bar.                                       | Yes      |
+| bar_inset           | The inset of the bar.                                           | Yes      |
 
 ---
 
