@@ -4,7 +4,7 @@
 
 | Name                       | INT | Message                                                                                                |
 | -------------------------- | --- | ------------------------------------------------------------------------------------------------------ |
-| `INTIALIZATION`            | 0   | === GM EzConsole v1.3 ===<br>Type "help" to start.                                                     |
+| `INTIALIZATION`            | 0   | === GM EzConsole v`ezConsole_version` ===<br>Type "help" to start.                                     |
 | `NOT_ENOUGH_PARAMS`        | 1   | `command` must receive at least `min_params` argument(s).<br>(`params_count` were given)               |
 | `TOO_MANY_PARAMS`          | 2   | `command` must receive at most `max_params` argument(s).<br>(`params_count` were given)                |
 | `INVALID_PARAM`            | 3   | Command "`command`" has no param "`param`".                                                            |
