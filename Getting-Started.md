@@ -70,5 +70,14 @@ The following table shows the available configurations and their default values:
 | `ezConsole_prop_typeahead_elements`   | The max number of elements to show on the type-ahead suggestions.                           | `20`                        |
 | `ezConsole_prop_nav_scroll_speed`     | The speed of the scroll when navigating through the console.                                | `1`                         |
 | `ezConsole_prop_blur_quality`         | The quality of the blur effect. (1: Worse quality less GPU, 4: Best quality more GPU)       | `3`                         |
+| `ezConsole_prop_blur_multiplier`      | The multiplier of the blur effect.                                                          | `2.5`                       |
 | `ezConsole_autocreate`                | If `true`, the console will be created automatically when the game starts.                  | `true`                      |
 | `ezConsole_key_toggle`                | The key to toggle the console.                                                              | `vk_f1`                     |
+| `ezConsole_key_nav_up`                | The key to navigate up in the console.                                                      | `vk_up`                     |
+| `ezConsole_key_nav_down`              | The key to navigate down in the console.                                                    | `vk_down`                   |
+| `ezConsole_key_nav_left`              | The key to move the console cursor left.                                                    | `vk_left`                   |
+| `ezConsole_key_nav_right`             | The key to move the console cursor right.                                                   | `vk_right`                  |
+| `ezConsole_key_auto_complete`         | The key to auto-complete the command in the console.                                        | `vk_tab`                    |
+| `ezConsole_key_send_line`             | The key to submit the command in the console.                                               | `vk_enter`                  |
+
+---
