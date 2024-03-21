@@ -30,7 +30,7 @@ new EzConsoleCommand(
   console_command_alert,
   [new EzConsoleCommandArgument("message", "Message to show")]
 );
-````
+```
 
 5. Once you have created the command, it would automatically be added to the list of commands. You can now run your project and type `alert` on the console, followed by a `message`. If everything went well, you should see the alert with your message on screen.
 
@@ -60,7 +60,7 @@ The following table shows the list of base commands included on the `default_com
 | get        | Gets a variable or all variables from an instance. | [instance_id, variable_name]        | [false]                     |
 | delete     | Delete an instance.                                | [instance_id]                       | [true]                      |
 | fps        | Shows or toggles the current FPS.                  | [false/true]                        | [false]                     |
-| overlay    | Shows or hides the debug overlay.                  | [false/true]                        | [false]                     |
+| debug_view | Shows or hides the debug views.                    | [false/true]                        | [false]                     |
 
 ---
 
@@ -83,7 +83,7 @@ Remember that the commands should have this format:
 ```json
 {
   "name": "command_name",
-  "short": "command_short_name",
+  "alias": "command_short_name",
   "desc": "Short description of the command",
   "args": [
     {
@@ -98,12 +98,15 @@ Remember that the commands should have this format:
 }
 ```
 
+> [!IMPORTANT]
+> The `short` field was changed to `alias` in versions 1.3.0+. If you have a command with a short name, you should use the `alias` field instead.
+
 You can see some examples of a command on the `default_commands.json` file. The following table shows the meaning of each field:
 
 | Field         | Description                                                         | Required               |
 | ------------- | ------------------------------------------------------------------- | ---------------------- |
 | name          | The name of the command.                                            | Yes                    |
-| short         | The short name of the command.                                      | No (use "" to disable) |
+| alias         | The alias of the command. (`short` before v1.3.0)                   | No (use "" to disable) |
 | desc          | The description of the command.                                     | No                     |
 | args          | An array of arguments of the command.                               | No                     |
 | args.name     | The name of the argument.                                           | Yes                    |
