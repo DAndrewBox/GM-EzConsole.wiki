@@ -28,7 +28,8 @@ Just import the extension and you should be good to go. :)
 
 ## Setting up on an existing project
 
-> **IMPORTANT NOTE:** If you already installed this extension before and have custom commands callbacks or functions on the `ezConsole_custom_commands` script, **you should not import the `ezConsole_custom_commands` on step 1**.
+> [!IMPORTANT]
+> If you already installed this extension before and have custom commands callbacks or functions on the `ezConsole_custom_commands` script, **you should not import the `ezConsole_custom_commands` on step 1**.
 
 If you want to set up the extension on an existing project, you can do so by following these steps:
 
