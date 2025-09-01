@@ -115,3 +115,5 @@ The following table shows the available configurations and their default values:
 | `ezConsole_key_nav_right`             | The key to move the console cursor right.                                                   | `vk_right`                  |
 | `ezConsole_key_auto_complete`         | The key to auto-complete the command in the console.                                        | `vk_tab`                    |
 | `ezConsole_key_send_line`             | The key to submit the command in the console.                                               | `vk_enter`                  |
+
+---
