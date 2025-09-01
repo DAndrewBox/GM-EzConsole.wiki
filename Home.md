@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Images/banner.png" alt="GameMaker EzConsole" />
+  <img src="https://github.com/DAndrewBox/GM-EzConsole/Images/banner.png" alt="GameMaker EzConsole" />
 </p>
 
 ## An open-source GameMaker extension that natively integrates a customizable terminal console to your projects.
