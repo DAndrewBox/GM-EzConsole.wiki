@@ -9,5 +9,3 @@
 - [🌱 Getting Started](./Getting-Started)
 - [📚 Documentation](./Documentation)
 - [▶️ Commands](./Commands)
-- [📜 License](#-license)
-- [🤝 Contributing](#-contributing)
