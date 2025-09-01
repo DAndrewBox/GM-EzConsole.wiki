@@ -30,7 +30,7 @@ This is the offline version of the official and up-to-date documentation for **G
   - [ezConsole_is_visible](#ezconsole_is_visible)
   - [ezConsole_set_visible](#ezconsole_set_visible)
   - [ezConsole_set_hidden](#ezconsole_set_hidden)
-- [Theme Customization](#theme-customization)
+- [Customization](#customization)
   - [Using a theme](#using-a-theme)
   - [Create your own theme (file)](#create-your-own-theme-using-skin-files)
   - [Create your own theme (code)](#create-your-own-theme-via-code)
