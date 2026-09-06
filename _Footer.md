@@ -1,1 +1,1 @@
-[> EzConsole by DAndrëwBox (2022 - 2025)_ ]
+[> EzConsole by DAndrëwBox (2022 - 2026)_ ]
