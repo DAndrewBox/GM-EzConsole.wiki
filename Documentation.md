@@ -28,10 +28,12 @@ This is the offline version of the official and up-to-date documentation for **G
   - [ezConsole\_info](#ezconsole_info)
   - [ezConsole\_is\_open](#ezconsole_is_open-)
   - [ezConsole\_is\_visible](#ezconsole_is_visible-)
+  - [ezConsole\_is\_focused](#ezconsole_is_focused-)
   - [ezConsole\_set\_visible](#ezconsole_set_visible-)
   - [ezConsole\_set\_invisible](#ezconsole_set_invisible-)
 - [Console Window](#console-window-)
   - [Focus](#focus-)
+  - [Draw order](#draw-order)
   - [Resizing](#resizing-)
   - [Scrolling](#scrolling-)
   - [Copying from the log](#copying-from-the-log-)
@@ -405,6 +407,18 @@ ezConsole_is_visible() -> Boolean
 
 ---
 
+### ezConsole_is_focused ![](https://img.shields.io/badge/v1.4.0-ffd200?style=flat)
+Check whether the console currently holds the keyboard. Returns a boolean.
+
+Only a focused console reads input, so this is what to test before letting your own code react
+to a key the console might be consuming.
+
+```ts
+ezConsole_is_focused() -> Boolean
+```
+
+---
+
 ### ezConsole_set_visible ![](https://img.shields.io/badge/v1.3.0-ffd200?style=flat)
 
 Set the console to be visible.
@@ -451,11 +465,32 @@ While focused the console draws its drop shadow and highlights its border with t
 Anything typed while the console is unfocused is discarded when it regains focus, so a stray
 keystroke never shows up in the bar later.
 
+### Draw order
+
+The console renders in the **Post Draw** event at `ezConsole_prop_depth` (`-10000`), so it is
+the last instance drawn within that event and sits above everything drawn in the regular Draw
+events.
+
+> [!IMPORTANT]
+> Post Draw runs *before* the Draw GUI events. Anything your game draws in Draw GUI, Draw GUI
+> Begin or Draw GUI End is therefore painted **on top of** the console, and is not covered by
+> it or picked up by its background blur. Draw those elements in a regular Draw event if they
+> should sit under the console.
+
+The blur samples `application_surface`, which holds the regular Draw output only. That is the
+same reason GUI-drawn content is never blurred.
+
 ### Resizing ![](https://img.shields.io/badge/v1.4.0-ffd200?style=flat)
 
 Dragging the bottom-right corner resizes the console. The cursor turns into `cr_size_nwse`
 while the corner is under the mouse or being dragged, and the corner itself is marked with a
 small grip.
+
+> [!NOTE]
+> The console remembers the cursor it found before taking it over and restores exactly that,
+> so a game drawing its own cursor (usually via `cr_none`) is not left with the default arrow.
+> Set `ezConsole_enable_cursor_change` to `false` to stop the console touching the cursor at
+> all - resizing still works, only the cursor stops changing.
 
 - The **minimum** size is whatever size the current theme asks for, so a console can never be
   shrunk below its theme.
@@ -496,8 +531,6 @@ default). The whole behaviour can be turned off with `ezConsole_enable_log_copy`
 > The notice is drawn in the window title bar, so it is only visible when the skin's anchor
 > is `EZ_CONSOLE_ANCHOR.NONE`. A docked console has no title bar to put it in.
 
-Your own code can raise one of those notices with `console_show_notice(text)`, for anything
-that is worth acknowledging but not worth a log entry.
 
 The scrollbar overlaps the right edge of the log area, and it takes the click first, so
 dragging the bar never copies a line by accident.
@@ -506,8 +539,7 @@ dragging the bar never copies a line by accident.
 thing from clicking the log.
 
 The **copy button** in the window title bar, to the left of the close button, copies the
-_whole_ log at once, every entry with its timestamp, one per line. `console_copy_log_to_clipboard()`
-does the same from your own code and returns how many lines it copied.
+_whole_ log at once, every entry with its timestamp, one per line.
 
 ### The title bar ![](https://img.shields.io/badge/v1.4.0-ffd200?style=flat)
 
@@ -519,19 +551,18 @@ A console with the `EZ_CONSOLE_ANCHOR.NONE` anchor gets a title bar with three b
 | Copy log            | Right    | Copies the whole log to the clipboard.        |
 | Close               | Right    | Hides the console, same as the toggle key.    |
 
-Icons sit at `ezConsole_prop_header_icon_alpha` (`.90` by default) and go fully opaque while
+Icons sit at `ezConsole_prop_header_icon_alpha` (`.80` by default) and go fully opaque while
 hovered. The copy and close buttons also draw a disc behind them in the theme's
 `bar_color_highlight` while hovered. Clicking anywhere else on the title bar drags the
 console instead.
 
-Their hit areas come from `console_get_header_buttons()`, which the drawing reads too, so a
-button's clickable area is always exactly where its icon is, including after a resize.
+A button's clickable area is derived from the same geometry that positions its icon, so the
+two can never drift apart, including after a resize.
 
 ### Pasting ![](https://img.shields.io/badge/v1.4.0-ffd200?style=flat)
 
 `Ctrl + V` pastes, and so does clicking the **middle mouse button** anywhere on the console -
-the same gesture an X11 terminal uses. Both go through `console_paste_from_clipboard()`, so
-both behave identically:
+the same gesture an X11 terminal uses. Both share one code path, so both behave identically:
 
 - The text is inserted **at the text cursor**, not appended to the end of the line. `Ctrl + V`
   used to always append, ignoring wherever the cursor was.
@@ -738,7 +769,6 @@ The following table shows the available style variables:
 | console_bar_height                     | The height in pixels of the bar that shows the current command.                                |
 | console_bar_color                      | The color of the bar that shows the current command.                                           |
 | console_bar_color_highlight            | The color of the bar that shows the current command when the user selects a typeahead command. |
-| console_bar_max_chars                  | The maximum number of characters that can be shown in the bar.                                 |
 | console_log_xpad                       | The horizontal padding of the log.                                                             |
 | console_log_ypad                       | The vertical padding of the log.                                                               |
 | console_blur_amount                    | The amount of blur that will be applied to the game behind the console.                        |
